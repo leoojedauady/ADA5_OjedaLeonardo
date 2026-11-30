@@ -1,0 +1,8 @@
+# Salida de compilación de Maven
+target/
+
+# Archivos de IDE
+.idea/
+*.iml
+.vscode/
+nbproject/
